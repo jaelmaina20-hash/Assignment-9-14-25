@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/c99f400fec.js" crossorigin="anonymous"></script></script></script>
+</head>
+<body>
+     <!-- Navbar section -->
+     <header class="header">
+        <nav class="navbar">
+         <div class="logo"><h1>Wai<span>rimu</span></h1></div>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+         </ul>
+        </nav>
+    </header>
+    <!-- main section -->
+     <section>
+
+    <h2 class="contact">Contact Me!</h2><br>
+     <p class="contact">Use the form below or email me at <a href="mailto:youremail@example.com">jaelmaina2.0@gmail.com</a></p>
+
+            <form action="/submit" method="post">
+            <label for="username">Username</label>
+            <input type="text" name="username" id="username" required pattern="[A-Za-z]{4,10}" title="username mustbe 4-10 letters"> 
+            <label for="email">Email</label>
+            <input type="email" name="email" required>
+            <label for="password">Password</label>
+            <input type="password" name="password" required>
+            <label for="message">Message</label> 
+            <textarea name="message" id="message" rows="6" columns="70"></textarea>
+            <input type="submit" name="submit" id="submit">
+            </form><br>   
+    </section>
+     </section>
+     <!-- footer section -->
+        <footer>
+         <nav class="footer nav">
+          <ul>
+            <li> <div>
+                <a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i>Instagram</a>
+                <a href="https://www.whatsapp.com"><i class="fa-brands fa-whatsapp"></i>Whatsapp</a>
+                <a href="https://www.twitter.com"><i class="fa-brands fa-x-twitter"></i>X</a>
+                 </div>
+            </li>
+          </ul>
+             </nav>
+        <p class="copyright">&copy; 2025 All rights reserved</p>
+    </footer>
+</body>
+</html>
